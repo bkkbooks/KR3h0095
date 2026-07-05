@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3h0095_001.yaml, hash: 'sha256:8368199c9bad509e82842d711285cfede90070c351e50d1e9744229453705e58'}
+  - {seq: 1, filename: KR3h0095_001.yaml, hash: 'sha256:878c63955989dd1fdb2f001e176ff867e9d5992ec6a2d6284ee3fb54aad79c01'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3h0095_001.markers.yaml, hash: 'sha256:169ece231f59a1aeeaa28ee65b87c0fce8868ff6818aa5c25bba4eaa6792c27d'}
+  - {seq: 1, role: markers, filename: assets/KR3h0095_001.markers.yaml, hash: 'sha256:1ca78982df1921c0c07084d336a8ca92567ac9be9b6e08530fe204c0353588e0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 畫山水敘
   type: section
   level: 1
-hash: sha256:06ffee53bf371ba2f58b594a410a5900f2e6058b392c781c66ff2aa5da2143cb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:bbfb18d9ecc707a322096d9e886621de6dc8903d8be31f734fd1779e9d33a297
