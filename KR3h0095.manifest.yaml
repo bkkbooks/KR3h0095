@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3h0095/v1
 canonical_location: https://kanripo.org/bkk/KR3h0095/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 畫山水敘一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3h0095_001.yaml, hash: 'sha256:878c63955989dd1fdb2f001e176ff867e9d5992ec6a2d6284ee3fb54aad79c01'}
+  - {seq: 1, filename: KR3h0095_001.yaml, hash: 'sha256:466c8a5ea2e0731ffd498e71d8a21220158891c06c6ffa9589cc94bdaa34baf9'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3h0095_001.markers.yaml, hash: 'sha256:1ca78982df1921c0c07084d336a8ca92567ac9be9b6e08530fe204c0353588e0'}
+  - {seq: 1, role: markers, filename: assets/KR3h0095_001.markers.yaml, hash: 'sha256:bbee079db14114ecebce48a004a4e715ff5ae738bedb54a52f332db95d61419f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 畫山水敘
   type: section
   level: 1
-hash: sha256:bbfb18d9ecc707a322096d9e886621de6dc8903d8be31f734fd1779e9d33a297
+hash: sha256:d7016c37adf3d10c0058c3e71f9d9d373cf01b634f1cd18d43448da549e7355c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
